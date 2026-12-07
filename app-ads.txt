@@ -1,6 +1,8 @@
 # app-ads.txt for HarMar Games (https://manucharyanmarine.github.io/app-ads.txt)
 # ironSource / LevelPlay. Reseller list from docs.unity.com (ironSource authorized resellers), copied 2026-11-24; re-check it from time to time.
 OWNERDOMAIN=manucharyanmarine.github.io
+# Unity Ads (bidding network in LevelPlay, Organization Core ID), added 2026-12-07
+unity.com, 18968539760490, DIRECT, 96cabb5fbdde37a7
 ironsrc.com, 702643, DIRECT
 media.net, 8CUH2L333, RESELLER
 sharethrough.com, 3817, RESELLER, d53b998a7bd4ecd2
