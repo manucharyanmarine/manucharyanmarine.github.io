@@ -22,6 +22,7 @@ Each game has its own folder; the site root keeps only what belongs to the whole
 | `lampbloom/icon.png` | LampBloom's full-size icon (1024 px), a copy of `LampBloom/Assets/Branding/AppIcon.png` |
 | `lasttile/icon-192.png` | Last Tile's icon for its card (from `LastTile/Assets/Branding/AppIcon.png`) |
 | `lasttile/privacy.html` | Last Tile's privacy policy (the game opens this URL); the only copy, edit it here |
+| `lasttile/terms.html` | Last Tile's Terms of Service (EN, with HY and RU summaries), for Play Console like LampBloom's; adds online play and fair-play rules |
 | `privacy.html`, `terms.html` | **Redirects** to `lampbloom/…` (keeping `#anchor`), since 2026-12-21. LampBloom 1.0.x opens `/privacy.html` and Play Console may still point to the old addresses: never delete them |
 
 The pages load nothing from other sites (no fonts, scripts or trackers) and carry a strict Content-Security-Policy.
