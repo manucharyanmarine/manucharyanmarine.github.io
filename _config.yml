@@ -1,0 +1,3 @@
+# GitHub Pages (Jekyll): the README is for this repository, not for the site
+exclude:
+  - README.md
